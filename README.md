@@ -17,27 +17,27 @@ Moon Landing Page is a responsive promotional webpage developed using HTML and C
 ## ◆ System Architecture
 ```mermaid
 graph TD
-    subgraph DOMStructure ["HTML5 Document Object Model"]
-        Head["Document Head<br/>Meta Tags & Viewport Config"]
-        Body["Document Body Root"]
-        Body --> Nav["Navigation Bar &<br/>Brand Identity"]
-        Body --> Hero["Hero Section Container"]
-        Hero --> Content["Headline &<br/>Descriptive Copy"]
-        Hero --> CTA["Call-to-Action<br/>Action Buttons"]
-        Hero --> Visual["Hero Visual Asset<br/>(moon.jpg)"]
+    subgraph DOMStructure ["&nbsp; HTML5 Document Object Model &nbsp;"]
+        Head["&nbsp; Document Head &nbsp;<br/>&nbsp; Meta &amp; Viewport &nbsp;"]
+        Body["&nbsp; Document Body Root &nbsp;"]
+        Body --> Nav["&nbsp; Navigation Bar &nbsp;<br/>&nbsp; &amp; Brand &nbsp;"]
+        Body --> Hero["&nbsp; Hero Section &nbsp;<br/>&nbsp; Container &nbsp;"]
+        Hero --> Content["&nbsp; Headline &amp; &nbsp;<br/>&nbsp; Copy &nbsp;"]
+        Hero --> CTA["&nbsp; Call-to-Action &nbsp;<br/>&nbsp; Buttons &nbsp;"]
+        Hero --> Visual["&nbsp; Hero Visual &nbsp;<br/>&nbsp; (moon.jpg) &nbsp;"]
     end
 
-    subgraph StylingPipeline ["CSS3 Layout Engine"]
-        Reset["CSS Global Reset &<br/>Typography"] --> FlexBox["CSS Flexbox Alignment"]
-        FlexBox --> MediaQueries["Responsive Breakpoints<br/>Desktop • Tablet • Mobile"]
-        MediaQueries --> VisualStyles["Color Contrast &<br/>Hover Transitions"]
+    subgraph StylingPipeline ["&nbsp; CSS3 Layout Engine &nbsp;"]
+        Reset["&nbsp; CSS Global Reset &nbsp;<br/>&nbsp; &amp; Typography &nbsp;"] --> FlexBox["&nbsp; CSS Flexbox &nbsp;<br/>&nbsp; Alignment &nbsp;"]
+        FlexBox --> MediaQueries["&nbsp; Responsive Breakpoints &nbsp;<br/>&nbsp; Desktop • Mobile &nbsp;"]
+        MediaQueries --> VisualStyles["&nbsp; Contrast &amp; &nbsp;<br/>&nbsp; Transitions &nbsp;"]
     end
 
-    subgraph ClientExecution ["Browser Runtime"]
-        DOMStructure --> RenderTree["Render Tree Construction"]
+    subgraph ClientExecution ["&nbsp; Browser Runtime &nbsp;"]
+        DOMStructure --> RenderTree["&nbsp; Render Tree &nbsp;<br/>&nbsp; Construction &nbsp;"]
         StylingPipeline --> RenderTree
-        RenderTree --> LayoutPass["Layout & Paint Engine"]
-        LayoutPass --> Viewport["Responsive Browser Display"]
+        RenderTree --> LayoutPass["&nbsp; Layout &amp; Paint &nbsp;<br/>&nbsp; Engine &nbsp;"]
+        LayoutPass --> Viewport["&nbsp; Responsive &nbsp;<br/>&nbsp; Display &nbsp;"]
     end
 ```
 
