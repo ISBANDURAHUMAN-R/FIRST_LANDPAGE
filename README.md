@@ -11,45 +11,56 @@
 ▣ Project Structure
 
 ```text
-```text
-CODSOFT_taskno_LANDPAGE/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── .gitignore
-├── index.html
-├── LICENSE
-├── moon.jpg
-├── README.md
-└── stylemoon.css
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- Central hero section with heading typography, descriptive body text, and call-to-action buttons.
-- Responsive layout adapting smoothly to desktop, tablet, and mobile viewport sizes.
-- Clean lunar aesthetic featuring custom CSS styling and imagery (`moon.jpg`).
+*List features here.*
 
 ➵ Quick Start
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE.git
-   cd CODSOFT_taskno_LANDPAGE
-   ```
-2. Open `index.html` directly in a browser or serve it locally:
-   ```bash
-   python -m http.server 8000
-   ```
+*Fast start instructions.*
 
 ⬢ Technologies Used
 
-- **Markup:** HTML5
-- **Styling:** CSS3 (Flexbox & Responsive Media Queries)
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+graph TD
+    subgraph DOMStructure["HTML5 DOM"]
+        Head["Document\nHead<br/>Me\nta &\nViewport"]
+        Body["Document Body Root"]
+        Body --> Nav["Navigation\nBar<br/>&\nBrand"]
+        Body --> Hero["Hero\nSection<br/>Con\ntainer"]
+        Hero --> Content["Headline &<br/>Copy"]
+        Hero --> CTA["Call-to-Action<br/>Bu\n\nttons"]
+        Hero --> Visual["Hero\nVisual<br/>(moo\nn.jpg)"]
+    end
+
+    subgraph StylingPipeline["CSS3 Layout"]
+        Reset["CSS\nGlobal\nReset<br/>&\nT\nypography"] --> FlexBox["CSS\nFlexbox<br/>Alig\nnment"]
+        FlexBox --> MediaQueries["Responsive\nRules<br/\n>Desktop /\nMobile"]
+        MediaQueries --> VisualStyles["Contrast\n&<br/>Trans\nitions"]
+    end
+
+    subgraph ClientExecution["Browser Runtime"]
+        DOMStructure --> RenderTree["Render\nTree<br/>Cons\ntruction"]
+        StylingPipeline --> RenderTree
+        RenderTree --> LayoutPass["Layout\n&\nPaint<br/>Engine"]
+        LayoutPass --> Viewport["Responsive<br/>Displa\n\ny"]
+    end
+```
+
+```mermaid
+flowchart TD
+    Load["Load\nindex.html<br/>\nin\nBrowser"] --> ParseHTML["Parse\nSemantic<br/>H\nTML5\nStructure"]
+    ParseHTML --> LoadCSS["Apply\nstylemoon.css<\nbr/>&\nFlexbox Rules"]
+    LoadCSS --> LoadMedia["Load\nmoon.jpg<br/>He\nro\nAsset"]
+    LoadMedia --> Paint["Compute\nBreakpoints<\nbr/>&\nPaint Viewport"]
+```
 
 ```mermaid
 graph TD
@@ -91,15 +102,7 @@ flowchart TD
 
 ▲ Installation
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE.git
-   cd CODSOFT_taskno_LANDPAGE
-   ```
-2. Open `index.html` directly in a browser or serve it locally:
-   ```bash
-   python -m http.server 8000
-   ```
+*Installation steps.*
 
 ※ Developer
 
