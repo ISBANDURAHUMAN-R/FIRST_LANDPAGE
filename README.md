@@ -87,8 +87,8 @@ flowchart TD
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE.git
-cd CODSOFT_taskno_LANDPAGE
+git clone https://github.com/ISBANDURAHUMAN-R/FIRST_LANDPAGE.git
+cd FIRST_LANDPAGE
 ```
 
 **2. Run the local server**
