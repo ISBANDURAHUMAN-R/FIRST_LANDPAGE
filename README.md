@@ -1,60 +1,176 @@
+## About the Project
+
 <p align="center">
-  <img src="assets/banner.png" alt="FIRST_LANDPAGE Banner" width="100%">
-</p>
 
-# ◈ Moon Landing Page
+<a href="https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE/actions/workflows/ci.yml"><img src="https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE/actions/workflows/ci.yml/badge.svg" alt="CI"></a>   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">   <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
 
-[![CI](https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE/actions/workflows/ci.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE/actions/workflows/ci.yml)
+✴︎ About
 
-## ◆ About the Project
-Moon Landing Page is a responsive promotional webpage developed using HTML and CSS as part of the CodSoft Web Development Internship. The project demonstrates core front-end styling principles including CSS Flexbox layouts, typography hierarchy, and asset composition.
+*Provide a concise project description.*
 
-## ❖ Key Features
+▣ Project Structure
+
+```text
+```text
+CODSOFT_taskno_LANDPAGE/
+├── .github/
+│   └── workflows/
+├── assets/
+│   └── banner.png
+├── .gitignore
+├── index.html
+├── LICENSE
+├── moon.jpg
+├── README.md
+└── stylemoon.css
+```
+```
+
+❖ Key Features
+
 - Central hero section with heading typography, descriptive body text, and call-to-action buttons.
 - Responsive layout adapting smoothly to desktop, tablet, and mobile viewport sizes.
-- Clean lunar aesthetic featuring custom CSS styling and imagery.
+- Clean lunar aesthetic featuring custom CSS styling and imagery (`moon.jpg`).
 
-## ◆ System Architecture
+➵ Quick Start
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE.git
+   cd CODSOFT_taskno_LANDPAGE
+   ```
+2. Open `index.html` directly in a browser or serve it locally:
+   ```bash
+   python -m http.server 8000
+   ```
+
+⬢ Technologies Used
+
+- **Markup:** HTML5
+- **Styling:** CSS3 (Flexbox & Responsive Media Queries)
+
+➴ System Architecture
+
 ```mermaid
 graph TD
-    subgraph DOMStructure ["&nbsp; HTML5 Document Object Model &nbsp;"]
-        Head["&nbsp; Document Head &nbsp;<br/>&nbsp; Meta &amp; Viewport &nbsp;"]
-        Body["&nbsp; Document Body Root &nbsp;"]
-        Body --> Nav["&nbsp; Navigation Bar &nbsp;<br/>&nbsp; &amp; Brand &nbsp;"]
-        Body --> Hero["&nbsp; Hero Section &nbsp;<br/>&nbsp; Container &nbsp;"]
-        Hero --> Content["&nbsp; Headline &amp; &nbsp;<br/>&nbsp; Copy &nbsp;"]
-        Hero --> CTA["&nbsp; Call-to-Action &nbsp;<br/>&nbsp; Buttons &nbsp;"]
-        Hero --> Visual["&nbsp; Hero Visual &nbsp;<br/>&nbsp; (moon.jpg) &nbsp;"]
+    subgraph DOMStructure["HTML5 DOM"]
+        Head["Document\nHead<br/>Meta &\nViewport"]
+        Body["Document Body Root"]
+        Body --> Nav["Navigation Bar<br/>&\nBrand"]
+        Body --> Hero["Hero\nSection<br/>Container"]
+        Hero --> Content["Headline &<br/>Copy"]
+        Hero --> CTA["Call-to-Action<br/>Bu\nttons"]
+        Hero --> Visual["Hero\nVisual<br/>(moon.jpg)"]
     end
 
-    subgraph StylingPipeline ["&nbsp; CSS3 Layout Engine &nbsp;"]
-        Reset["&nbsp; CSS Global Reset &nbsp;<br/>&nbsp; &amp; Typography &nbsp;"] --> FlexBox["&nbsp; CSS Flexbox &nbsp;<br/>&nbsp; Alignment &nbsp;"]
-        FlexBox --> MediaQueries["&nbsp; Responsive Breakpoints &nbsp;<br/>&nbsp; Desktop • Mobile &nbsp;"]
-        MediaQueries --> VisualStyles["&nbsp; Contrast &amp; &nbsp;<br/>&nbsp; Transitions &nbsp;"]
+    subgraph StylingPipeline["CSS3 Layout"]
+        Reset["CSS Global\nReset<br/>&\nTypography"] --> FlexBox["CSS\nFlexbox<br/>Alignment"]
+        FlexBox --> MediaQueries["Responsive\nRules<br/>Desktop /\nMobile"]
+        MediaQueries --> VisualStyles["Contrast\n&<br/>Transitions"]
     end
 
-    subgraph ClientExecution ["&nbsp; Browser Runtime &nbsp;"]
-        DOMStructure --> RenderTree["&nbsp; Render Tree &nbsp;<br/>&nbsp; Construction &nbsp;"]
+    subgraph ClientExecution["Browser Runtime"]
+        DOMStructure --> RenderTree["Render\nTree<br/>Construction"]
         StylingPipeline --> RenderTree
-        RenderTree --> LayoutPass["&nbsp; Layout &amp; Paint &nbsp;<br/>&nbsp; Engine &nbsp;"]
-        LayoutPass --> Viewport["&nbsp; Responsive &nbsp;<br/>&nbsp; Display &nbsp;"]
+        RenderTree --> LayoutPass["Layout &\nPaint<br/>Engine"]
+        LayoutPass --> Viewport["Responsive<br/>Displa\ny"]
     end
 ```
 
-## ⬢ Technologies Used
-- HTML5
-- CSS3
-
-## § Requirements
-- Modern web browser
-
-## ▲ Installation & Execution
-```bash
-# Open index.html directly or serve locally
-python -m http.server 8000
+```mermaid
+flowchart TD
+    Load["Load\nindex.html<br/>in\nBrowser"] --> ParseHTML["Parse\nSemantic<br/>HTML5\nStructure"]
+    ParseHTML --> LoadCSS["Apply\nstylemoon.css<br/>&\nFlexbox Rules"]
+    LoadCSS --> LoadMedia["Load\nmoon.jpg<br/>Hero\nAsset"]
+    LoadMedia --> Paint["Compute\nBreakpoints<br/>&\nPaint Viewport"]
 ```
-Open `http://localhost:8000` in your web browser.
 
-## ※ Developer
-Developer: ISBANDU RAHUMAN R  
-GitHub: https://github.com/ISBANDURAHUMAN-R
+⟡ Requirements
+
+*Specify requirements.*
+
+▲ Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ISBANDURAHUMAN-R/CODSOFT_taskno_LANDPAGE.git
+   cd CODSOFT_taskno_LANDPAGE
+   ```
+2. Open `index.html` directly in a browser or serve it locally:
+   ```bash
+   python -m http.server 8000
+   ```
+
+※ Developer
+
+**Isbandu Rahuman R.**
+
+## About The Project
+
+Moon Landing Page is a responsive promotional webpage developed using HTML and CSS as part of the CodSoft Web Development Internship. The project demonstrates core front-end styling principles including CSS Flexbox layouts, typography hierarchy, and asset composition.
+
+## System Architecture
+
+```mermaid
+graph TD
+    subgraph DOMStructure["HTML5 DOM"]
+        Head["Document Head<br/>Meta & Viewport"]
+        Body["Document Body Root"]
+        Body --> Nav["Navigation Bar<br/>& Brand"]
+        Body --> Hero["Hero Section<br/>Container"]
+        Hero --> Content["Headline &<br/>Copy"]
+        Hero --> CTA["Call-to-Action<br/>Buttons"]
+        Hero --> Visual["Hero Visual<br/>(moon.jpg)"]
+    end
+
+    subgraph StylingPipeline["CSS3 Layout"]
+        Reset["CSS Global Reset<br/>& Typography"] --> FlexBox["CSS Flexbox<br/>Alignment"]
+        FlexBox --> MediaQueries["Responsive Rules<br/>Desktop / Mobile"]
+        MediaQueries --> VisualStyles["Contrast &<br/>Transitions"]
+    end
+
+    subgraph ClientExecution["Browser Runtime"]
+        DOMStructure --> RenderTree["Render Tree<br/>Construction"]
+        StylingPipeline --> RenderTree
+        RenderTree --> LayoutPass["Layout & Paint<br/>Engine"]
+        LayoutPass --> Viewport["Responsive<br/>Display"]
+    end
+```
+
+## Workflow / Execution Flow
+
+```mermaid
+flowchart TD
+    Load["Load index.html<br/>in Browser"] --> ParseHTML["Parse Semantic<br/>HTML5 Structure"]
+    ParseHTML --> LoadCSS["Apply stylemoon.css<br/>& Flexbox Rules"]
+    LoadCSS --> LoadMedia["Load moon.jpg<br/>Hero Asset"]
+    LoadMedia --> Paint["Compute Breakpoints<br/>& Paint Viewport"]
+```
+
+## Usage
+
+Open `http://localhost:8000` in your web browser and resize the viewport to inspect the responsive hero layout and navigation styling.
+
+## Testing
+
+No automated test suite is configured in this repository; layout and responsiveness are verified manually in the browser and via `.github/workflows/ci.yml`.
+
+## Future Improvements
+
+- Add subtle CSS keyframe animations and scroll-reveal transitions.
+- Optimize `moon.jpg` with modern WebP/AVIF formats and lazy loading.
+- Add interactive modal or newsletter subscription feedback.
+
+## Contribution
+
+Contributions are welcome. Fork the repository, create a feature branch, and open a pull request with your improvements.
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+## Developer / Credits
+
+Developer: Isbandu Rahuman R.  
+GitHub: [https://github.com/ISBANDURAHUMAN-R](https://github.com/ISBANDURAHUMAN-R)
+
