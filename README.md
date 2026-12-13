@@ -1,7 +1,7 @@
 # ◈ MOON LANDING PAGE — Responsive Promotional Website
 
 <p align="center">
-  <img" alt="banner" src="https://github.com/user-attachments/assets/dc6199f4-048a-4f1f-ad90-d7bc1fbe58ac" />
+  <img alt="banner" src="https://github.com/user-attachments/assets/dc6199f4-048a-4f1f-ad90-d7bc1fbe58ac" />
 
 </p>
 
