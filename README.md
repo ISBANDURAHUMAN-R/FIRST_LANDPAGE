@@ -1,7 +1,8 @@
 # ◈ MOON LANDING PAGE — Responsive Promotional Website
 
 <p align="center">
-  <img src="assets/banner.png" alt="FIRST_LANDPAGE Banner" width="100%">
+  <img" alt="banner" src="https://github.com/user-attachments/assets/dc6199f4-048a-4f1f-ad90-d7bc1fbe58ac" />
+
 </p>
 
 <p align="center">
