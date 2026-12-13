@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-void: #020308;
+  --color-midnight: #080d1a;
+  --color-slate-surface: #0d1424;
+  --color-moonlight: #f4f6fa;
+  --color-silver: #9ca6ba;
+  --color-earthshine: #8ab4f8;
+}
+
+@layer base {
+  html {
+    background-color: #020308;
+    color: #f4f6fa;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: #020308;
+    color: #f4f6fa;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  /* Accessible keyboard focus indicator */
+  :focus-visible {
+    outline: 2px solid #8ab4f8;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle cosmic telemetry hairline grid */
+.lunar-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(244, 246, 250, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 246, 250, 0.03) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+/* Atmospheric radial mask for photographic frames */
+.image-vignette {
+  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 62%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 62%, transparent 100%);
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
